@@ -1,2 +1,2 @@
-unconfined_u:system_r:container_runtime_t
-system_u:system_r:spc_t
+. unconfined_u:system_r:container_runtime_t
+. system_u:system_r:spc_t
